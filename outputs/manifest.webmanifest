@@ -1,0 +1,10 @@
+{
+  "name": "NutriVista",
+  "short_name": "NutriVista",
+  "description": "Guía diaria de alimentación consciente.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f8f5",
+  "theme_color": "#155e48",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
